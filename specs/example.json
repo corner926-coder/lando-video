@@ -1,0 +1,62 @@
+{
+ "title": "STOP Using The Crown Holder AR",
+ "background": "storm",
+ "clips": [],
+ "hot": [
+  "STOP",
+  "STRIKER",
+  "MORE",
+  "WEAKER",
+  "WHY"
+ ],
+ "scenes": [
+  {
+   "tag": "NERFED",
+   "color": "red",
+   "title": [
+    "CROWN",
+    "HOLDER AR"
+   ],
+   "strike": true,
+   "rows": [
+    [
+     "ACCURACY",
+     -1
+    ],
+    [
+     "BASE DAMAGE",
+     -1
+    ]
+   ],
+   "lines": [
+    [
+     "Stop picking up the Crown Holder A R.",
+     "STOP PICKING UP THE CROWN HOLDER AR"
+    ]
+   ]
+  },
+  {
+   "tag": "BUFFED",
+   "color": "green",
+   "title": [
+    "STRIKER AR"
+   ],
+   "rows": [
+    [
+     "DAMAGE",
+     1
+    ],
+    [
+     "ACCURACY",
+     1
+    ]
+   ],
+   "lines": [
+    [
+     "Grab the Striker A R instead.",
+     "GRAB THE STRIKER AR INSTEAD"
+    ]
+   ]
+  }
+ ]
+}
