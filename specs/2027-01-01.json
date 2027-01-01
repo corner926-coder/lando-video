@@ -1,0 +1,23 @@
+{
+ "title": "2 Free Fortnite Skins Leave January 8",
+ "background": "rays",
+ "clips": [],
+ "hot": ["TWO","FREE","JANUARY","8TH","FOUR","EIGHT","SNAFFLE","TANKER","ONE","ZERO","TIGHT","SNOWFLAKE","EVERY"],
+ "scenes": [
+  {"tag":"ENDING SOON","color":"cyan","title":["2 FREE","SKINS"],
+   "lines":[["Two free Fortnite skins are about to disappear.","TWO FREE FORTNITE SKINS ARE ABOUT TO DISAPPEAR"],
+            ["Winterfest ends January eighth.","WINTERFEST ENDS JANUARY 8TH"]]},
+  {"tag":"OPEN 4 PRESENTS","color":"green","title":["SNAFFLE"],
+   "lines":[["Open four presents, and you unlock Snaffle.","OPEN FOUR PRESENTS AND YOU UNLOCK SNAFFLE"]]},
+  {"tag":"OPEN 8 PRESENTS","color":"orange","title":["TANKER"],
+   "lines":[["Open eight, and you unlock Tanker.","OPEN EIGHT AND YOU UNLOCK TANKER"]]},
+  {"tag":"THE CATCH","color":"red","title":["ONE","PER DAY"],"rows":[["MISSED DAYS",-1]],
+   "lines":[["But you only get one present a day, and missed days don't stack.","BUT YOU ONLY GET ONE PRESENT A DAY AND MISSED DAYS DON'T STACK"]]},
+  {"tag":"OPENED ZERO?","color":"yellow","title":["START","TODAY"],
+   "lines":[["So if you've opened zero, Snaffle is still doable. Tanker is super tight.","SO IF YOU'VE OPENED ZERO SNAFFLE IS STILL DOABLE TANKER IS SUPER TIGHT"],
+            ["Hit the snowflake at the top of the lobby.","HIT THE SNOWFLAKE AT THE TOP OF THE LOBBY"]]},
+  {"tag":"MY TAKE","color":"pink","title":["DON'T","WAIT"],
+   "lines":[["My take? Log in every day, and don't save any for the last morning.","MY TAKE? LOG IN EVERY DAY AND DON'T SAVE ANY FOR THE LAST MORNING"],
+            ["Which one do you want more, Snaffle or Tanker?","WHICH ONE DO YOU WANT MORE SNAFFLE OR TANKER?"]]}
+ ]
+}
